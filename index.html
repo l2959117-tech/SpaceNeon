@@ -1,0 +1,197 @@
+export default function NeonSpaceLanding() {
+  return (
+    <div className="min-h-screen bg-black text-white font-sans overflow-x-hidden">
+      {/* Background Glow */}
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,#7c3aed33,transparent_40%)] pointer-events-none"></div>
+
+      {/* Header */}
+      <header className="relative z-10 flex items-center justify-between px-6 py-5 border-b border-white/10 backdrop-blur-sm">
+        <h1 className="text-2xl font-bold tracking-wider text-purple-400">
+          NeonSpace
+        </h1>
+        <a
+          href="https://instagram.com/neonspaceled"
+          target="_blank"
+          className="bg-purple-600 hover:bg-purple-500 transition px-5 py-2 rounded-2xl font-semibold shadow-lg shadow-purple-700/40"
+        >
+          Instagram
+        </a>
+      </header>
+
+      {/* Hero */}
+      <section className="relative z-10 px-6 py-20 max-w-6xl mx-auto grid md:grid-cols-2 gap-14 items-center">
+        <div>
+          <div className="inline-block px-4 py-2 rounded-full bg-purple-500/20 border border-purple-400/30 text-sm mb-6 text-purple-300">
+            RGB LED Стрічка 5M + Пульт
+          </div>
+
+          <h2 className="text-5xl md:text-6xl font-extrabold leading-tight mb-6">
+            Зроби свою
+            <span className="text-purple-400 drop-shadow-[0_0_18px_rgba(168,85,247,0.9)]">
+              {' '}кімнату{' '}
+            </span>
+            як у TikTok
+          </h2>
+
+          <p className="text-gray-300 text-lg leading-relaxed mb-8">
+            RGB LED стрічка 5 метрів з пультом керування. Створи атмосферу gaming setup, chill room або неонової кімнати за кілька хвилин.
+          </p>
+
+          <div className="flex items-center gap-4 mb-8 flex-wrap">
+            <div className="text-5xl font-black text-purple-400">349₴</div>
+            <div className="line-through text-gray-500 text-2xl">499₴</div>
+          </div>
+
+          <div className="flex gap-4 flex-wrap">
+            <a
+              href="https://instagram.com/neonspaceled"
+              target="_blank"
+              className="bg-purple-600 hover:bg-purple-500 transition px-8 py-4 rounded-2xl font-bold text-lg shadow-[0_0_30px_rgba(168,85,247,0.6)]"
+            >
+              Замовити зараз
+            </a>
+
+            <a
+              href="#reviews"
+              className="border border-purple-400/40 hover:bg-purple-500/10 transition px-8 py-4 rounded-2xl font-semibold"
+            >
+              Відгуки
+            </a>
+          </div>
+        </div>
+
+        {/* Product Visual */}
+        <div className="relative">
+          <div className="absolute inset-0 bg-purple-600 blur-[120px] opacity-30 rounded-full"></div>
+
+          <div className="relative bg-white/5 border border-white/10 backdrop-blur-md rounded-[32px] p-6 shadow-2xl">
+            <img
+              src="/mnt/data/d1c1527a-ecde-4245-a4b9-c5e93bf83af8.png"
+              alt="RGB LED"
+              className="rounded-3xl w-full h-[420px] object-cover"
+            />
+
+            <div className="grid grid-cols-3 gap-3 mt-4">
+              <div className="h-3 rounded-full bg-red-500 shadow-lg shadow-red-500"></div>
+              <div className="h-3 rounded-full bg-green-500 shadow-lg shadow-green-500"></div>
+              <div className="h-3 rounded-full bg-blue-500 shadow-lg shadow-blue-500"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Advantages */}
+      <section className="relative z-10 max-w-6xl mx-auto px-6 py-16">
+        <h3 className="text-4xl font-bold text-center mb-14">
+          Чому саме <span className="text-purple-400">NeonSpace?</span>
+        </h3>
+
+        <div className="grid md:grid-cols-3 gap-6">
+          {[
+            {
+              title: 'RGB Підсвітка',
+              text: 'Яскраві кольори та режими для будь-якої атмосфери.'
+            },
+            {
+              title: 'USB Живлення',
+              text: 'Працює від ПК, PowerBank або зарядки.'
+            },
+            {
+              title: 'Пульт ДУ',
+              text: 'Керуй кольорами та ефектами дистанційно.'
+            },
+          ].map((item, index) => (
+            <div
+              key={index}
+              className="bg-white/5 border border-white/10 rounded-3xl p-8 hover:border-purple-400/40 transition hover:translate-y-[-4px]"
+            >
+              <div className="w-14 h-14 rounded-2xl bg-purple-500/20 flex items-center justify-center text-2xl mb-5 shadow-lg shadow-purple-500/20">
+                ✨
+              </div>
+
+              <h4 className="text-2xl font-bold mb-3">{item.title}</h4>
+              <p className="text-gray-400 leading-relaxed">{item.text}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Reviews */}
+      <section id="reviews" className="relative z-10 max-w-6xl mx-auto px-6 py-16">
+        <h3 className="text-4xl font-bold text-center mb-14">
+          Відгуки клієнтів
+        </h3>
+
+        <div className="grid md:grid-cols-3 gap-6">
+          {[
+            {
+              name: 'Андрій',
+              text: 'Дуже круто виглядає в кімнаті, особливо ввечері 🔥',
+            },
+            {
+              name: 'Максим',
+              text: 'Підключив до ПК, setup став як у TikTok 😅',
+            },
+            {
+              name: 'Влад',
+              text: 'За свої гроші топ, прийшло швидко.',
+            },
+            {
+              name: 'Олексій',
+              text: 'Кольори яскраві, пульт працює нормально.',
+            },
+            {
+              name: 'Ігор',
+              text: 'Брав для gaming кімнати, виглядає дорого.',
+            },
+            {
+              name: 'Данило',
+              text: 'Реально додає атмосферу в кімнату.',
+            },
+          ].map((review, index) => (
+            <div
+              key={index}
+              className="bg-white/5 border border-white/10 rounded-3xl p-6"
+            >
+              <div className="text-yellow-400 text-xl mb-4">★★★★★</div>
+              <p className="text-gray-300 mb-5 leading-relaxed">
+                {review.text}
+              </p>
+              <div className="font-bold text-purple-300">{review.name}</div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Order */}
+      <section className="relative z-10 px-6 py-20">
+        <div className="max-w-4xl mx-auto bg-gradient-to-r from-purple-700/30 to-fuchsia-600/20 border border-purple-400/20 rounded-[40px] p-10 text-center backdrop-blur-xl">
+          <h3 className="text-4xl font-black mb-6">
+            Замов RGB LED прямо зараз
+          </h3>
+
+          <p className="text-gray-300 text-lg mb-8">
+            Кількість обмежена. Пиши в Instagram для швидкого замовлення.
+          </p>
+
+          <div className="text-5xl font-black text-purple-400 mb-8">
+            349₴
+          </div>
+
+          <a
+            href="https://instagram.com/neonspaceled"
+            target="_blank"
+            className="inline-block bg-purple-600 hover:bg-purple-500 transition px-10 py-5 rounded-2xl font-black text-xl shadow-[0_0_40px_rgba(168,85,247,0.6)]"
+          >
+            Написати в Instagram
+          </a>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="relative z-10 border-t border-white/10 py-8 text-center text-gray-500 text-sm">
+        © 2026 NeonSpace • LED RGB Store
+      </footer>
+    </div>
+  );
+}
